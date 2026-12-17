@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-16 by Bank of Tanzania — 114 rates, first 60 shown. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by Bank of Tanzania — 114 rates, first 60 shown. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
